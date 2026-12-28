@@ -70,7 +70,11 @@
   .state{color:var(--soft);text-align:center;padding:26px}
   footer{padding:54px 0 82px;color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
   footer .mono{font-family:var(--mono);font-size:12px}
+  /* The live table needed 407px, so a phone scrolled sideways. */
+  @media (max-width:480px){#lb{padding:16px 12px}#lb th,#lb td{padding:8px 4px;font-size:13px}#lb th{font-size:10px}#lb .cls{display:block;margin-left:0}}
   .toggle{position:fixed;top:16px;right:16px;background:var(--card);border:1px solid var(--line);color:var(--soft);border-radius:8px;padding:6px 10px;font-family:var(--mono);font-size:12px;cursor:pointer;z-index:10}
+  /* On a phone the fixed button covered table cells while scrolling. */
+  @media (max-width:480px){.toggle{position:absolute}}
 </style>
 </head>
 <body>
